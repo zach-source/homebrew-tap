@@ -29,30 +29,30 @@ jobs:
           cat > Formula/nixfleet.rb << EOF
           class Nixfleet < Formula
             desc "Fleet management CLI for deploying Nix configurations to non-NixOS hosts"
-            homepage "https://github.com/zach-source/nix-fleet"
+            homepage "https://github.com/stigenai/nix-fleet"
             version "${VERSION}"
             license "MIT"
 
             on_macos do
               on_arm do
-                url "https://github.com/zach-source/nix-fleet/releases/download/v${VERSION}/nixfleet-darwin-arm64.tar.gz"
+                url "https://github.com/stigenai/nix-fleet/releases/download/v${VERSION}/nixfleet-darwin-arm64.tar.gz"
                 sha256 "${DARWIN_ARM64}"
               end
 
               on_intel do
-                url "https://github.com/zach-source/nix-fleet/releases/download/v${VERSION}/nixfleet-darwin-amd64.tar.gz"
+                url "https://github.com/stigenai/nix-fleet/releases/download/v${VERSION}/nixfleet-darwin-amd64.tar.gz"
                 sha256 "${DARWIN_AMD64}"
               end
             end
 
             on_linux do
               on_arm do
-                url "https://github.com/zach-source/nix-fleet/releases/download/v${VERSION}/nixfleet-linux-arm64.tar.gz"
+                url "https://github.com/stigenai/nix-fleet/releases/download/v${VERSION}/nixfleet-linux-arm64.tar.gz"
                 sha256 "${LINUX_ARM64}"
               end
 
               on_intel do
-                url "https://github.com/zach-source/nix-fleet/releases/download/v${VERSION}/nixfleet-linux-amd64.tar.gz"
+                url "https://github.com/stigenai/nix-fleet/releases/download/v${VERSION}/nixfleet-linux-amd64.tar.gz"
                 sha256 "${LINUX_AMD64}"
               end
             end
